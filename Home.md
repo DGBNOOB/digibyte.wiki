@@ -1,129 +1,69 @@
-| Title       | Contribution Guidelines     |
+| Title       | Home                        |
 |-------------|-----------------------------|
-| Description | Guide to contribute to the DigiByte Wiki|
+| Description |                             |
 | Published   | true                        |
-| Date        | 2023-10-22T11:38:22.657Z    |
+| Date        | 2023-10-22T10:29:51.174Z    |
 | Tags        |                             |
 | Editor      | markdown                    |
-| DateCreated | 2023-10-22T09:24:43.645Z    |
+| DateCreated | 2023-10-21T16:11:24.368Z    |
 
-# Contribution Guidelines
+# DigiByte Blockchain
 
-Thank you for considering contributing to the DigiByte Blockchain Community Wiki. This guide outlines the process and guidelines for contributing to our wiki, ensuring that your contributions are valuable, well-structured, and easy for the community to understand.
+Welcome to the DigiByte Blockchain Community Wiki! This space is dedicated to providing in-depth and unbiased information about the DigiByte Blockchain project. We aim to offer a comprehensive overview of DigiByte's technical specifications, its history, and its place within the broader blockchain ecosystem.
 
-## Where to Contribute
+## What is DigiByte?
 
-We accept contributions exclusively through GitHub, using Pull Requests (PRs) made to the `Develop` branch of our repository. You can find our GitHub repository here: [DigiByte Wiki GitHub Repository](https://github.com/DigiByte-Core/digibyte/wiki).
+DigiByte is a decentralized blockchain platform designed to provide a secure, fast, and scalable environment for various use cases. Launched on January 10, 2014, with a genesis block that contained the message: "USA TODAY: 10/Jan/2014, Target: Data stolen from up to 110M customers," DigiByte has gained recognition for its commitment to decentralization and security.
 
-## Preferred Syntax for Contribution
+## Key Features
 
-We accept contributions in the following formats, listed in order of preference:
+### 1. Multi-Algo Consensus
 
-1. **Markdown (MD)**: Markdown is the preferred format for contributions. It is well-supported by the wiki platform.
-2. **HTML**: Contributions in HTML are accepted but are not the preferred format. Ensure that your HTML is well-structured and compliant.
-3. **Plaintext**: While plaintext contributions are accepted, they should be used sparingly, as they offer limited formatting options.
+DigiByte employs a unique approach to consensus by implementing multiple mining algorithms. This enhances security and decentralization by reducing the risk of a 51% attack.
 
-## Wiki Platform
+### 2. DigiShield and MultiShield
 
-Our wiki platform runs on Wiki.js, a modern and user-friendly platform for documentation. To ensure your contributions are compatible with our platform, please refer to our [Markdown Guide](https://wiki.digibyte.org/en/contribute/markdown-guide).
+DigiShield and MultiShield are mechanisms developed to adjust the difficulty of mining, making it more responsive to network changes, and mitigating the impact of large mining operations.
 
-## Discussion and Comments
+### 3. Segregated Witness (SegWit)
 
-Users can engage in discussions and offer comments directly on the wiki platform. However, please note the following:
+DigiByte was one of the early adopters of Segregated Witness (SegWit) technology, which improves scalability and transaction security. Serialized blocks support a maximum size of 4 MB (4,000,000 bytes).
 
-- To participate in discussions and comment on articles, users must be logged in.
-- Users can log in to the wiki platform using their GitHub credentials, simplifying the authentication process.
+### 4. UTXO Blockchain
 
-## Suggestions and Proposals
+DigiByte uses a UTXO (Unspent Transaction Output) model for its blockchain, offering a solid foundation for secure and efficient transactions.
 
-If you wish to make suggestions or propose new content or changes to existing content, we encourage you to create GitHub Issues on our repository. This helps us manage and track suggestions, making it easier for the community to engage with your proposals.
+### 5. Issuance and Emission
 
-## Contribution Workflow
+DigiByte utilizes a block mining reward model, with an initial block reward of 72,000 DigiBytes, and an issuance that sees approximately a 1% reduction per month. The maximum supply of DigiBytes is capped at 21,000,000,000 (21 billion DigiBytes).
 
-1. Fork the [DigiByte Wiki GitHub Repository](https://github.com/dgbat/digibyte-wiki) to your GitHub account.
+## Community-Driven Development
 
-2. Clone your forked repository to your local development environment.
+DigiByte has a vibrant and passionate community that actively contributes to its development. The project operates as an open-source endeavor, which encourages collaboration and transparency.
 
-3. Create a new branch from the `Develop` branch. Name it appropriately to describe your contribution.
+## Use Cases
 
-4. Make your desired changes to the wiki content, ensuring they follow the preferred syntax (MD, HTML, or Plaintext).
+DigiByte serves as a versatile blockchain, finding applications in various industries such as cybersecurity, secure data storage, decentralized applications (DApps), and more. The platform's speed and security make it a compelling choice for developers and businesses.
 
-5. Commit your changes to your branch.
+## Technical Specifications
 
-6. Push your branch to your forked repository on GitHub.
+- **Block Timing**: An expected block timing of 15 seconds.
+- **Block Share**: An equal share of 20% per algorithm.
+- **Max Block Size**: A maximum block size of 1 MB (1,000,000 bytes).
+- **Difficulty Adjustment**: Difficulty adjustment occurs every 1 block, with separate difficulty shares.
+- **Address Formats**: DigiByte supports multiple address formats, including "D" for legacy addresses, "3" for multi-signature addresses, and "dgb1" for SegWit Bech32 addresses.
+- **Denominations**: The plural form of the DigiByte cryptocurrency is "DigiBytes," with a ticker symbol of DGB and a currency symbol of Ɗ (Unicode: U+018A). The precision extends to 10⁻⁸, with subunits including mDGB (miliDigiByte, 1/1000), µDGB (microDigibyte, 1/1000000), and ɗSats (digiSatoshi, Digis, 1/100000000).
 
-7. Create a Pull Request (PR) from your branch to the `Develop` branch of the main repository. In the PR description, please provide a brief summary of your contribution.
+---
 
-8. Our maintainers will review your PR, provide feedback if needed, and merge it if it meets our contribution guidelines.
+Join the Discussion
 
-Your contributions are highly appreciated, and they play a crucial role in maintaining and improving the DigiByte Blockchain Community Wiki. Thank you for being part of our community!
+This Community Wiki is open to everyone interested in learning more about the DigiByte Blockchain. Whether you're a developer, enthusiast, or researcher, you'll find valuable insights and resources here. Feel free to explore the articles, guides, and discussions contributed by the community. If you have insights, technical knowledge, or questions, please contribute and join the discussion.
 
-If you have any questions or need assistance with the contribution process, please feel free to reach out to our maintainers or community members.
+Dive into the world of DigiByte and explore the technology that powers this innovative blockchain project.
 
-# Git Contribution Guide
-This guide provides a quick reference for using Git to contribute to the DigiByte Blockchain Community Wiki. It assumes you have a basic understanding of Git.
+For official information and updates, visit the [DigiByte website](https://www.digibyte.org/).
 
-## Cloning the Repository
+_**Note**: This Wiki is community-driven and not affiliated with the official DigiByte project. We aim to provide unbiased and informative content about the DigiByte Blockchain._
 
-1. **Fork the Repository**: Click the <kbd>Fork</kbd> button on the [DigiByte Wiki GitHub Repository](https://github.com/dgbat/digibyte-wiki) to create a copy in your GitHub account.
-
-2. **Clone Your Fork**: Clone your forked repository to your local development environment.
-
-```bash
-git clone https://github.com/YourGitHubUsername/digibyte-wiki.git
-```
-
-## Create a Branch
-
-1. **Create a New Branch**: Name it appropriately to describe your contribution. A common convention is to prefix the branch name with "feature/" or "fix/" followed by a descriptive name.
-
-```bash
-git checkout -b feature/descriptive-branch-name
-```
-
-## Making changes
-
-### Edit and Add files
-
-Make your desired changes to the wiki content, and add new or modified files.
-
-```bash
-# Make your changes
-# Add files for staging
-git add file1.md file2.md
-```
-
-### Commit Changes
-
-Commit your changes with a descriptive message.
-
-```bash
-git commit -m "Add new content to file1.md"
-```
-
-> If you want to make a longer commit message you can ommit the `-m` flag and the message.
-> You will be prompted to create the commit message in your default editor.
-> The first line will be the subject title and the third line will start your actual content message.
-{.is-info}
-
-### Push and Create a Pull Request
-
-1. **Push Your Branch**: Push your branch to your forked repository on GitHub.
-
-```bash
-git push origin feature/descriptive-branch-name
-```
-
-2. **Create a Pull Request (PR)**: Navigate to the [DigiByte Wiki GitHub Repository](https://github.com/DigiByte-Core/digibyte/wiki), click on "New Pull Request," and choose your branch.
-
-### Branch Naming Convention
-
-To maintain consistency and clarity in branch names, we recommend using the following naming convention:
-
-* Feature Branch: Prefix with "feature/" and provide a descriptive name. Example: `feature/update-markdown-guide`.
-
-* Fix Branch: Prefix with "fix/" and provide a descriptive name. Example: `fix/typo-in-article`.
-
-This naming convention helps quickly identify the purpose of each branch and is widely used in collaborative software development.
-
-That's it! Your contributions to the DigiByte Blockchain Community Wiki will go through the review process, and if approved, they will be merged into the main repository. Thank you for your contributions!
+Feel free to add to the content through [Github](https://github.com/DigiByte-Core/digibyte/wiki/).
