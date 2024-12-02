@@ -25,7 +25,7 @@ We accept contributions in the following formats, listed in order of preference:
 
 ## Wiki Platform
 
-Our wiki platform runs on Wiki.js, a modern and user-friendly platform for documentation. To ensure your contributions are compatible with our platform, please refer to our [Markdown Guide](https://wiki.digibyte.org/en/contribute/markdown-guide).
+Our wiki platform runs on GitHub Flavored Markdown (GFM), a modern and user-friendly platform for documentation. To ensure your contributions are compatible with our platform, please refer to Basic writing and formatting syntax [Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax?form=MG0AV3#headingshttps://wiki.digibyte.org/en/contribute/markdown-guide).
 
 ## Discussion and Comments
 
@@ -40,11 +40,11 @@ If you wish to make suggestions or propose new content or changes to existing co
 
 ## Contribution Workflow
 
-1. Fork the [DigiByte Wiki GitHub Repository](https://github.com/dgbat/digibyte-wiki) to your GitHub account.
+1. Fork the [DigiByte-Core/digibyte Repository](https://github.com/DigiByte-Core/digibyte) to your GitHub account. 
 
-2. Clone your forked repository to your local development environment.
+2. Create a new branch from the `Develop` branch. Name it appropriately to describe your contribution.
 
-3. Create a new branch from the `Develop` branch. Name it appropriately to describe your contribution.
+3. Clone [DigiByte-Core/digibyte/wiki](https://github.com/DigiByte-Core/digibyte/wiki) Repository, Clone this locally.  
 
 4. Make your desired changes to the wiki content, ensuring they follow the preferred syntax (MD, HTML, or Plaintext).
 
@@ -61,13 +61,45 @@ Your contributions are highly appreciated, and they play a crucial role in maint
 If you have any questions or need assistance with the contribution process, please feel free to reach out to our maintainers or community members.
 
 # Git Contribution Guide
-This guide provides a quick reference for using Git to contribute to the DigiByte Blockchain Community Wiki. It assumes you have a basic understanding of Git.
+This guide provides a quick reference for using Git to contribute to the GitHub DigiByte-Core digibyte Wiki. It assumes you have a basic understanding of Git.
 
 ## Cloning the Repository
 
-1. **Fork the Repository**: Click the <kbd>Fork</kbd> button on the [DigiByte Wiki GitHub Repository](https://github.com/dgbat/digibyte-wiki) to create a copy in your GitHub account.
+1. **Fork the Repository**: Click the <kbd>Fork</kbd> button on the [DigiByte-Core/digibyte](https://github.com/DigiByte-Core/digibyte) to create a copy in your GitHub account.  
 
-2. **Clone Your Fork**: Clone your forked repository to your local development environment.
+    **Note**:  GitHub wikis don't have a direct fork button like repositories do. However, you can still fork the content by following these steps: 
+
+2. **Clone DigiByte-Core/digibyte/wiki Repository**  
+
+    Go to the wiki page of the original repository.  
+    Click the Clone this wiki locally link and copy the URL.  
+    Use the git clone command in your terminal:  
+
+```bash
+git clone https://github.com/DigiByte-Core/digibyte.wiki.git
+```
+
+3. **Add a Remote for Your Forked Wiki**  
+Navigate to the cloned wiki directory:  
+
+```bash
+cd digibyte.wiki
+```  
+
+4. Add a remote for your forked repository's wiki:
+
+```bash
+git remote add forked-wiki https://github.com/yourusername/digibyte.wiki.git
+```
+
+5. **Push the Wiki Content to Your Fork**  
+Push the cloned wiki content to your forked repository's wiki:
+
+```bash
+git push forked-wiki master
+```
+
+**Note**: By following these steps, you’ll ensure that the wiki content from the original repository is carried over to your fork.  
 
 ```bash
 git clone https://github.com/YourGitHubUsername/digibyte-wiki.git
@@ -114,7 +146,7 @@ git commit -m "Add new content to file1.md"
 git push origin feature/descriptive-branch-name
 ```
 
-2. **Create a Pull Request (PR)**: Navigate to the [DigiByte Wiki GitHub Repository](https://github.com/DigiByte-Core/digibyte/wiki), click on "New Pull Request," and choose your branch.
+2. **Create a Pull Request (PR)**: Navigate to the [DigiByte-Core digibyte](https://github.com/DigiByte-Core/digibyte), click on "New Pull Request," and choose your branch.
 
 ### Branch Naming Convention
 
