@@ -101,10 +101,6 @@ git push forked-wiki master
 
 **Note**: By following these steps, you’ll ensure that the wiki content from the original repository is carried over to your fork.  
 
-```bash
-git clone https://github.com/YourGitHubUsername/digibyte-wiki.git
-```
-
 ## Create a Branch
 
 1. **Create a New Branch**: Name it appropriately to describe your contribution. A common convention is to prefix the branch name with "feature/" or "fix/" followed by a descriptive name.
