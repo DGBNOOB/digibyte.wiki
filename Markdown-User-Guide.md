@@ -7,633 +7,173 @@
 | Editor      | markdown                    |
 | DateCreated | 2023-10-22T09:21:48.118Z    |
 
+# Overview  
+Markdown is a lightweight markup language with plain text formatting syntax. It's the go-to syntax for writing documentation on major code repositories such as GitHub.
+GitHub Flavored Markdown (GFM) is based on the [CommonMark specification](https://spec.commonmark.org/) but includes some useful extensions, such as tables, task lists, and strikethroughs, that make it even more powerful for writing on GitHub.
+This way, it maintains compatibility with CommonMark while enhancing the capabilities for a richer documentation experience.
 
-# Overview
 
-Markdown is a lightweight markup language with plain text formatting syntax. It's the de-facto syntax for writing documentation on major code repositories such as GitHub.
+# Markdown Guide
 
-Wiki.js supports the full [CommonMark specification](https://spec.commonmark.org/) + adds some useful extensions (including the Github Flavored Markdown addons).
-
-# User Guide
-
-## Blockquotes
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a **greater-than** symbol, followed by a space, before each line of text.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Blockquote](/assets/ui/ui-markdown-blockquotes.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-> Lorem ipsum dolor sit amet
-> Consectetur adipiscing elit
+## Headings
+Use `#` to create headings:
+```markdown
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
 ```
 
-> Lorem ipsum dolor sit amet
-> Consectetur adipiscing elit
-
-#### Stylings
-
-By adding a class on a separate line, after the blockquote, you can change the look of the blockquote. Note that these stylings are specific to Wiki.js and will fallback to standard blockquote styling in other applications.
-
-- Blue: `is-info`
-- Green: `is-success`
-- Yellow: `is-warning`
-- Red: `is-danger`
-
-```css
-> Lorem ipsum dolor sit amet
-> Consectetur adipiscing elit
-{.is-info}
+## Styling Text
+Add emphasis with **bold** and *italics*:
+```markdown
+**bold text**
+*italicized text*
 ```
 
-> This is a default unstyled blockquote.
-
-> This is a `{.is-info}` blockquote.
-{.is-info}
-
-> This is a `{.is-success}` blockquote.
-{.is-success}
-
-> This is a `{.is-warning}` blockquote.
-{.is-warning}
-
-> This is a `{.is-danger}` blockquote.
-{.is-danger}
-
-## Bold
-
-### Tab {.tabset}
-
-#### Usage
-
-Using **double asterisks** symbols before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Bold](/assets/ui/ui-markdown-bold.png =x30){.radius-4} button in the toolbar.
-- By selecting text, then pressing <kbd>CTRL</kbd> + <kbd>B</kbd>
-
-#### Examples
-
-```js
-Lorem **ipsum** dolor
+## Quoting Text
+Create blockquotes with `>`:
+```markdown
+> This is a blockquote.
 ```
 
-Lorem **ipsum** dolor
-
-## Code Blocks
-
-### Tab {.tabset}
-
-#### Usage
-
-Using **triple backticks** symbols before and after the text selection, on dedicated lines.
-
-#### Shortcuts
-- Using the **Code Block** tool in the left toolbar.
-
-#### Examples
-
-````
-```
-function lorem (ipsum) {
-	const dolor = 'consectetur adipiscing elit'
+## Quoting Code
+Show code blocks with triple backticks:
+<pre>
+```javascript
+function greet() {
+  console.log("Hello, world!");
 }
 ```
-````
+</pre>
 
-#### Syntax Highlighting
-
-By default, a code block is rendered as plain preformatted text. It's however preferable to use syntax highlighting for programming code, allowing for easier readability. To specify the programming language used in the code block, simply add the language keyword right after the opening triple backticks:
-
-````java
-```java
-// some code here
-```
-````
-
-Refer to the [reference list](https://github.com/highlightjs/highlight.js#supported-languages) of about 185 supported programming languages.
-
-## Content Tabs
-
-### Tab {.tabset}
-
-#### Usage
-
-> This feature is only available from version 2.4 and up.
-{.is-info}
-
-Using headers and adding the `{.tabset}` class to the parent header. The parent header text will not be shown in the final result.
-
-Note that you can use any header level, as long as the children headers are one level higher. For example, if a parent header is `###` *(h3)*, the tabs headers must be `####` *(h4)*. The maximum header level for a parent being 5 and the children 6.
-
-#### Examples
-
-```
-# Tabs {.tabset}
-## First Tab
-
-Any content here will go into the first tab...
-
-## Second Tab
-
-Any content here will go into the second tab...
-
-## Third Tab
-
-Any content here will go into the third tab...
-```
-
-## Emojis
-
-### Tab {.tabset}
-
-#### Usage
-
-Using the syntax `:identifier:`
-
-See the [Emoji Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/) for the full list of possible options.
-
-#### Examples
-
-```markdown
-:apple:
-
-Can be also be used :fire: inline
-```
-
-:apple:
-
-Can also be used :fire: inline.
-
-## Footnotes
-
-### Tab {.tabset}
-
-#### Usage
-
-Use the syntax `[^1]` for the location of the footnote in the main text, and `[^1]: this is a footnote` for the actual footnote.  Footnotes themselves will automatically appear at the bottom of the page under a horizontal line.
-
-#### Examples
-
-```markdown
-This sentence[^1] needs a few footnotes.[^2]
-
-[^1]: A string of syntactic words.
-[^2]: A useful example sentence.
-```
-This sentence[^1] needs a few footnotes.[^2]
-
-[^1]: A string of syntactic words.
-[^2]: A useful example sentence.
-
-## Headers
-
-### Tab {.tabset}
-
-#### Usage
-
-Using between 1 and 6 **hashtag** symbol(s), followed by a space, before the text selection.
-
-#### Shortcuts
-- On the desired line, then clicking the ![Header](/assets/ui/ui-markdown-headers.png =x30){.radius-4} dropdown button in the toolbar.
-- On the desired line, press <kbd>CTRL</kbd> + <kbd>ALT</kbd> +  <kbd>Right</kbd> to increase the header level.
-- On the desired line, press <kbd>CTRL</kbd> + <kbd>ALT</kbd> +  <kbd>Left</kbd> to decrease the header level.
-
-#### Examples
-
-```
-# Header 1
-## Header 2
-### Header 3
-#### Header 4
-##### Header 5
-###### Header 6
-```
-
-## Horizontal Line
-
-### Tab {.tabset}
-
-#### Usage
-
-Using **triple dash** symbols on a dedicated line.
-
-#### Shortcuts
-- By clicking the ![Horizontal Rule](/assets/ui/ui-markdown-hr.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-Lorem ipsum dolor
-
----
-
-Consectetur adipiscing elit
-```
-
-Lorem ipsum dolor
-
----
-
-Consectetur adipiscing elit
-
-## Images
-
-### Tab {.tabset}
-
-#### Usage
-
-Using the syntax `![Image alt text](Image source "Image title")`.
-
-Image alt text - text that is displayed when the image could not be loaded
-Image source - file path of image
-Image title - is displayed when the user hovers over the picture
-
-#### Shortcuts
-- Using the **Assets** tool in the left toolbar.
-
-#### Examples
-
-```markdown
-![Lorem ipsum](https://dolor.example.com/sit/amet.jpg "Lorem ipsum")
-
-Consectetur ![adipiscing](/link/to/image.jpg) elit
-```
-
-#### Dimensions
-
-Sometimes images are too large or maybe you want the image to fill up all the available space.
-
-Simply at the dimensions at the end of the image path in the following format:
-
-```
-![Image](/link/to/image.jpg =100x50)
-```
-
-You can also omit one of the values to automatically keep the image ratio:
-
-```
-![Image](/link/to/image.jpg =100x)
-![Image](/link/to/image.jpg =x50)
-```
-
-It's also possible to use other units, like %. Useful when you need the image to take all the available space:
-
-```
-![Image](/link/to/image.jpg =100%x)
-```
-
-## Inline Code
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a **backtick** symbol before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Inline Code](/assets/ui/ui-markdown-inlinecode.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-Lorem `ipsum` dolor
-```
-
-Lorem `ipsum` dolor
-
-## Italic
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a **single asterisk** symbol before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Italic](/assets/ui/ui-markdown-italic.png =x30){.radius-4} button in the toolbar.
-- By selecting text, then pressing <kbd>CTRL</kbd> + <kbd>I</kbd>
-
-#### Examples
-
-```js
-Lorem *ipsum* dolor
-```
-
-Lorem *ipsum* dolor
-
-## Keyboard Keys
-
-### Tab {.tabset}
-
-#### Usage
-
-Using `<kbd>` before and `</kbd>` after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Keyboard Keys](/assets/ui/ui-markdown-kbd.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
+## Supported Color Models
+Use HTML `span` tags to add color:
 ```html
-Lorem ipsum dolor <kbd>CTRL</kbd> + <kbd>C</kbd>
+<span style="color: red;">This is red text</span>
 ```
-
-Lorem ipsum dolor <kbd>CTRL</kbd> + <kbd>C</kbd>
 
 ## Links
-
-### Tab {.tabset}
-
-#### Usage
-
-Using the syntax `[Link Text](Link Target)`.
-
-#### Shortcuts
-- Using the **Link** tool in the left toolbar.
-
-#### Examples
-
+Create links with `[text](URL)`:
 ```markdown
-[Lorem ipsum](https://wiki.js.org/about)
-
-Consectetur [adipiscing](/install/requirements) elit
+[GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 ```
 
-[Lorem ipsum](https://wiki.js.org/about)
-
-Consectetur [adipiscing](/install/requirements) elit
-
-## Mermaid Diagrams
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a code block with the language **mermaid**.
-
-Refer to [Mermaid website](https://mermaid-js.github.io/mermaid) for the language reference.
-
-#### Examples
-
-````
-```mermaid
-sequenceDiagram
-    Alice ->> Bob: Hello Bob, how are you?
-    Bob-->>John: How about you John?
-    Bob--x Alice: I am good thanks!
-    Bob-x John: I am good thanks!
-    Note right of John: Bob thinks a long<br/>long time, so long<br/>that the text does<br/>not fit on a row.
-
-    Bob-->Alice: Checking with John...
-    Alice->John: Yes... John, how are you?
-```
-````
-
-## Ordered Lists
-
-### Tab {.tabset}
-
-#### Usage
-
-Using an **number**, followed by a **dot** symbol, followed by a space, before each line of text.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Ordered List](/assets/ui/ui-markdown-ol.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```
-1. Lorem ipsum dolor sit amet
-1. Consectetur adipiscing elit
-1. Morbi vehicula aliquam
+## Section Links
+Create section links with `#`:
+```markdown
+[Section Title](#section-title)
 ```
 
-1. Lorem ipsum dolor sit amet
-1. Consectetur adipiscing elit
-1. Morbi vehicula aliquam
-
-> While you can number each line numerically in order, it's easier to use the number **1** on each line. The final result will be incremented automatically. This way you don't need to re-number every single line when adding or removing a line later on.
-{.is-info}
-
-## PlantUML Diagrams
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a code block with the language **plantuml**.
-
-Refer to [PlantUML website](https://plantuml.com/) for the language reference.
-
-#### Examples
-
-````
-```plantuml
-Bob->Alice : hello
-```
-````
-
-```plantuml
-Bob->Alice : hello
+## Relative Links
+Create relative links:
+```markdown
+[Relative Link](../path/to/file.md)
 ```
 
-## Strikethrough
-
-### Tab {.tabset}
-
-#### Usage
-
-Using **double tildes** symbols before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Strikethrough](/assets/ui/ui-markdown-strike.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-Lorem ~~ipsum~~ dolor
+## Custom Anchors
+Create custom anchors using `<a>`:
+```html
+<a name="custom-anchor"></a>
 ```
 
-Lorem ~~ipsum~~ dolor
-
-## Subscript
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a **single tilde** symbol before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Subscript](/assets/ui/ui-markdown-sub.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-Lorem ~ipsum~ dolor
+## Images
+Add images with `![alt text](URL)`:
+```markdown
+![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 ```
 
-Lorem ~ipsum~ dolor
-
-## Superscript
-
-### Tab {.tabset}
-
-#### Usage
-
-Using a **single caret** symbol before and after the text selection.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Superscript](/assets/ui/ui-markdown-sup.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```js
-Lorem ^ipsum^ dolor
+## Lists
+Create unordered lists with `-`, `*`, or `+`:
+```markdown
+- First item
+- Second item
+- Third item
 ```
-
-Lorem ^ipsum^ dolor
-
-## Table
-
-### Tab {.tabset}
-
-#### Usage
-
-Using the syntax:
-
-```md
-| Header A1 | Header B1 | Header C1 |
-|-----------|-----------|-----------|
-| Cell A2   | Cell B2   | Cell C2   |
-| Cell A3   | Cell B3   | Cell C3   |
-...
+Or ordered lists with numbers:
+```markdown
+1. First item
+2. Second item
+3. Third item
 ```
-
-#### Examples
-
-```md
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Foo      | Bar      | Xyz      |
-| Abc      | Def      | 123      |
-```
-
-will result in:
-
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Foo      | Bar      | Xyz      |
-| Abc      | Def      | 123      |
-
-#### Stylings
-
-By adding the class `dense` on a separate line, after the table, you can make the table use a smaller font and smaller padding. For example:
-
-```md
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Foo      | Bar      | Xyz      |
-| Abc      | Def      | 123      |
-{.dense}
-```
-
-will result in:
-
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Foo      | Bar      | Xyz      |
-| Abc      | Def      | 123      |
-{.dense}
-
 
 ## Task Lists
-
-### Tab {.tabset}
-
-#### Usage
-
-Using the syntax `- [ ]` or a `- [x]`.
-
-#### Examples
-
-```
-- [x] Checked task item
-- [x] Another checked task item
-- [ ] Unchecked task item
-```
-
-- [x] Checked task item
-- [x] Another checked task item
-- [ ] Unchecked task item
-
-## Unordered Lists
-
-### Tab {.tabset}
-
-#### Usage
-
-Using an **asterisk** or a **dash** symbol, followed by a space, before each line of text.
-
-#### Shortcuts
-- By selecting text, then clicking the ![Unordered List](/assets/ui/ui-markdown-ul.png =x30){.radius-4} button in the toolbar.
-
-#### Examples
-
-```
-- Lorem ipsum dolor sit amet
-- Consectetur adipiscing elit
-- Morbi vehicula aliquam
-```
-
-- Lorem ipsum dolor sit amet
-- Consectetur adipiscing elit
-- Morbi vehicula aliquam
-
-#### Stylings
-
-By adding a class on a separate line, after the list, you can change the look of the list:
-
-- `links-list`
-- `grid-list`
-
-For example:
-
+Create task lists with `- [ ]`:
 ```markdown
-- Grid Item 1
-- Grid Item 2
-- Grid Item 3
-{.grid-list}
-
-- [Lorem ipsum dolor sit amet *Subtitle description here*](https://www.google.com)
-- [Consectetur adipiscing elit *Another subtitle description here*](https://www.google.com)
-- [Morbi vehicula aliquam *Third subtitle description here*](https://www.google.com)
-{.links-list}
+- [x] Completed task
+- [ ] Incomplete task
 ```
-will result in:
 
-- Grid Item 1
-- Grid Item 2
-- Grid Item 3
-{.grid-list}
+## Mentioning People and Teams
+Mention people and teams with `@`:
+```markdown
+@username
+```
 
-and:
+## Referencing Issues and Pull Requests
+Reference issues and PRs with `#`:
+```markdown
+#123
+```
 
-- [Link Title 1 *Subtitle description here*](https://www.google.com)
-- [Link Title 2 *Another subtitle description here*](https://www.google.com)
-- [Link Title 3 *Third subtitle description here*](https://www.google.com)
-{.links-list}
+## Referencing External Resources
+Reference external resources with full URLs:
+```markdown
+[External Resource](https://example.com)
+```
 
-> Note that these stylings are specific to Wiki.js and will fallback to standard list styling in other applications.
-{.is-warning}
+## Uploading Assets
+You can upload files by dragging and dropping them into the editor.
 
+## Using Emojis
+Use emojis with `:emoji_name:`:
+```markdown
+:smile:
+```
 
----
-[Source](https://docs.requarks.io/editors/markdown)
+## Paragraphs
+Separate paragraphs with a blank line:
+```markdown
+This is a paragraph.
+
+This is another paragraph.
+```
+
+## Footnotes
+Create footnotes with `[^1]` and define them at the end of the document:
+```markdown
+Here is a footnote reference[^1].
+
+[^1]: Here is the footnote.
+```
+
+## Alerts
+Create alerts with blockquotes:
+```markdown
+> **Note:** This is an alert.
+```
+
+## Hiding Content with Comments
+Hide content with HTML comments:
+```html
+<!-- This content is hidden -->
+```
+
+## Ignoring Markdown Formatting
+Ignore Markdown formatting with backslashes `\`:
+```markdown
+\*This text is not italicized\*
+```
+
+## Disable Markdown Rendering
+Disable Markdown rendering with HTML pre tags:
+```html
+<pre>
+This is not rendered as Markdown.
+</pre>
+```
+
+## Further Reading and References
+For more details, you can check out the [GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
