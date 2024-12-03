@@ -13,7 +13,7 @@ Thank you for considering contributing to the DigiByte Blockchain Community Wiki
 
 ## Where to Contribute
 
-We accept contributions exclusively through GitHub, using Pull Requests (PRs) made to the `Develop` branch of our repository. You can find our GitHub repository here: [DigiByte Wiki GitHub Repository](https://github.com/DigiByte-Core/digibyte/wiki).
+We accept contributions exclusively through GitHub, using Pull Requests (PRs) made to the `Develop` branch of our repository. You can find our GitHub repository here: [DigiByte-Core/digibyte Repository](https://github.com/DigiByte-Core/digibyte).
 
 ## Preferred Syntax for Contribution
 
