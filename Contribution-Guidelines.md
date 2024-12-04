@@ -42,19 +42,11 @@ If you wish to make suggestions or propose new content or changes to existing co
 
 1. Fork the [DigiByte-Core/digibyte Repository](https://github.com/DigiByte-Core/digibyte) to your GitHub account. 
 
-2. Create a new branch from the `Develop` branch. Name it appropriately to describe your contribution.
+2. Clone [DigiByte-Core/digibyte/wiki](https://github.com/DigiByte-Core/digibyte/wiki) Repository, Clone this locally.  
 
-3. Clone [DigiByte-Core/digibyte/wiki](https://github.com/DigiByte-Core/digibyte/wiki) Repository, Clone this locally.  
+3. Create an issue or contact the repository maintainers: Go to the original repository's [Issues tab](https://github.com/DigiByte-Core/digibyte/issues) and create a new issue. In the issue, explain your changes and provide a link to your forked wiki repository.
 
-4. Make your desired changes to the wiki content, ensuring they follow the preferred syntax (MD, HTML, or Plaintext).
-
-5. Commit your changes to your branch.
-
-6. Push your branch to your forked repository on GitHub.
-
-7. Create a Pull Request (PR) from your branch to the `Develop` branch of the main repository. In the PR description, please provide a brief summary of your contribution.
-
-8. Our maintainers will review your PR, provide feedback if needed, and merge it if it meets our contribution guidelines.
+4. The maintainers can review your changes and merge them into the main wiki repository if they find them valuable.
 
 Your contributions are highly appreciated, and they play a crucial role in maintaining and improving the DigiByte Blockchain Community Wiki. Thank you for being part of our community!
 
@@ -101,57 +93,24 @@ git push forked-wiki master
 
 **Note**: By following these steps, you’ll ensure that the wiki content from the original repository is carried over to your fork.  
 
-## Create a Branch
+## Create an Issue
+**Description**  
+I have made some improvements and updates to the DigiByte wiki and would like to contribute these changes to the original repository.
 
-1. **Create a New Branch**: Name it appropriately to describe your contribution. A common convention is to prefix the branch name with "feature/" or "fix/" followed by a descriptive name.
+**Steps Taken**
+1. Forked the original DigiByte wiki repository.
+2. Made necessary changes and updates in my forked repository.
+3. Committed and pushed the changes to my forked repository.
 
-```bash
-git checkout -b feature/descriptive-branch-name
-```
+**Link to Forked Wiki Repository**  
+You can review my changes here: [My Forked Wiki Repository](https://github.com/YOUR-USERNAME/digibyte.wiki)
 
-## Making changes
+**Request**  
+Please review the changes in my forked repository. If you find them valuable, kindly merge them into the main DigiByte wiki repository.
 
-### Edit and Add files
+Thank you!
 
-Make your desired changes to the wiki content, and add new or modified files.
-
-```bash
-# Make your changes
-# Add files for staging
-git add file1.md file2.md
-```
-
-### Commit Changes
-
-Commit your changes with a descriptive message.
-
-```bash
-git commit -m "Add new content to file1.md"
-```
-
-> If you want to make a longer commit message you can ommit the `-m` flag and the message.
-> You will be prompted to create the commit message in your default editor.
-> The first line will be the subject title and the third line will start your actual content message.
-{.is-info}
-
-### Push and Create a Pull Request
-
-1. **Push Your Branch**: Push your branch to your forked repository on GitHub.
-
-```bash
-git push origin feature/descriptive-branch-name
-```
-
-2. **Create a Pull Request (PR)**: Navigate to the [DigiByte-Core digibyte](https://github.com/DigiByte-Core/digibyte), click on "New Pull Request," and choose your branch.
-
-### Branch Naming Convention
-
-To maintain consistency and clarity in branch names, we recommend using the following naming convention:
-
-* Feature Branch: Prefix with "feature/" and provide a descriptive name. Example: `feature/update-markdown-guide`.
-
-* Fix Branch: Prefix with "fix/" and provide a descriptive name. Example: `fix/typo-in-article`.
-
-This naming convention helps quickly identify the purpose of each branch and is widely used in collaborative software development.
+**Additional Context**  
+If there are any questions or further modifications needed, please let me know.
 
 That's it! Your contributions to the DigiByte Blockchain Community Wiki will go through the review process, and if approved, they will be merged into the main repository. Thank you for your contributions!
