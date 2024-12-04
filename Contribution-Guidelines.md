@@ -111,6 +111,6 @@ Please review the changes in my forked repository. If you find them valuable, ki
 Thank you!
 
 **Additional Context**  
-If there are any questions or further modifications needed, please let me know.
+If there are any questions or further modifications needed, please let me know.  
 
 That's it! Your contributions to the DigiByte Blockchain Community Wiki will go through the review process, and if approved, they will be merged into the main repository. Thank you for your contributions!
